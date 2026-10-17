@@ -1,0 +1,6 @@
+{
+  "name": "VulnRemediate Excel - Security Mitigation & Macro Engine",
+  "description": "AI-powered vulnerability mitigation generator and Excel VBA Macro suite that analyzes security impact and descriptions from spreadsheets to generate immediate developer codebase fixes and code patches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
